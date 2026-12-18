@@ -28,4 +28,8 @@ dist/
 
 # Mission visualization artifacts are intentionally tracked.
 !outputs/*.png
+*.pdf
+
+# Local evaluation notes (contains prepared answers)
+EVALUATION_ANSWERS.md
 
